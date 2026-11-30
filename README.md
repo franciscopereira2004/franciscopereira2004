@@ -32,9 +32,7 @@ I work mostly in **TypeScript**: React on the frontend, Node.js with Fastify, Po
 
 ### Projects
 
-**UniNest** is a rental platform that connects landlords and students. It started as my final-year project and I'm still developing it for a public launch. The first version is public: [uninest-housing-hub](https://github.com/franciscopereira2004/uninest-housing-hub) (React, Fastify, Azure Cosmos DB).
-
-**FelixUberShop** is a grocery shop web app in JSP and MySQL, built for a university course: [projeto-lpi](https://github.com/franciscopereira2004/projeto-lpi).
+**UniNest** is a rental platform that connects landlords and students: property catalogue with filters and a map, contracts with digital signature, rent and shared-expense payments by Stripe or cash, and messaging between landlord and student. It started as my final-year project and I'm still developing it for a public launch. Built with React, TypeScript, Tailwind, Fastify, PostgreSQL with Drizzle ORM and Docker. The repository is private until launch.
 
 ---
 
