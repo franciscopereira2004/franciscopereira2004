@@ -1,11 +1,11 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:38BDF8&height=180&section=header&text=Francisco%20Pereira&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Full-stack%20Developer&descAlignY=60&descSize=18" alt="Francisco Pereira" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A5F,100:38BDF8&height=180&section=header&text=Francisco%20Pereira&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer&descAlignY=60&descSize=18" alt="Francisco Pereira" />
 </div>
 
 <br />
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=TypeScript+%7C+React+%7C+Node.js;Web+products%2C+dashboards+%26+streaming" alt="Full-stack Developer" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3500&pause=1200&color=38BDF8&center=true&vCenter=true&width=680&lines=TypeScript+%7C+React+%7C+Node.js;Fastify+%7C+PostgreSQL+%7C+Docker" alt="Software Engineer" />
 </div>
 
 <p align="center">
@@ -24,17 +24,25 @@
 
 ### About me
 
-Full-stack developer at **[Mars Shot](https://www.marsshot.eu)** and Computer Engineering student at **IPCB-ESTCB**, based in Castelo Branco, Portugal.
+Software engineer at **[Mars Shot](https://www.marsshot.eu)**, based in Castelo Branco, Portugal. I graduated in Computer Engineering from **IPCB-ESTCB** in 2026.
 
-I work mostly in **TypeScript**, across frontend and backend. I like products with both polish and structure — clean UI, solid APIs, and real-time features. Lately that has meant streaming overlays and platforms, marketplaces, and dashboards.
+I work mostly in **TypeScript**: React on the frontend, Node.js with Fastify, PostgreSQL and Docker on the backend. At Mars Shot I build web services, some of which use language models through Ollama. I also do freelance websites and admin panels for small businesses.
+
+---
+
+### Projects
+
+**UniNest** is a rental platform that connects landlords and students. It started as my final-year project and I'm still developing it for a public launch. The first version is public: [uninest-housing-hub](https://github.com/franciscopereira2004/uninest-housing-hub) (React, Fastify, Azure Cosmos DB).
+
+**FelixUberShop** is a grocery shop web app in JSP and MySQL, built for a university course: [projeto-lpi](https://github.com/franciscopereira2004/projeto-lpi).
 
 ---
 
 ### Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,vite,tailwind,html,css" alt="Frontend" /><br /><br />
-  <img src="https://skillicons.dev/icons?i=java,git,github,azure,discord,cloudflare" alt="Backend and tools" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,html,css" alt="Languages and frontend" /><br /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres,docker,java,git,github,githubactions,azure,cloudflare" alt="Backend and tools" />
 </div>
 
 <br />
