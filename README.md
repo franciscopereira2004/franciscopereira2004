@@ -17,7 +17,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/pfrancisco2004/"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/linkedin.png" height="40" alt="LinkedIn" /></a>
   <a href="https://github.com/franciscopereira2004"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/github.png" height="40" alt="GitHub" /></a>
-  <a href="mailto:franciscopera2004@gmail.com"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/email.png" height="40" alt="Email" /></a>
+  <a href="mailto:pfrancisco.pessoal@gmail.com"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/email.png" height="40" alt="Email" /></a>
 </p>
 
 ---
@@ -51,7 +51,7 @@ I work mostly in **TypeScript**: React on the frontend, Node.js with Fastify, Po
   <strong>Want to talk about a project or an idea?</strong>
 </p>
 <p align="center">
-  <a href="mailto:franciscopera2004@gmail.com"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/contact.png" height="42" alt="Get in touch" /></a>
+  <a href="mailto:pfrancisco.pessoal@gmail.com"><img src="https://raw.githubusercontent.com/franciscopereira2004/franciscopereira2004/master/assets/contact.png" height="42" alt="Get in touch" /></a>
 </p>
 
 <br />
